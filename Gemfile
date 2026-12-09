@@ -5,7 +5,7 @@ source "https://rubygems.org"
 # Specify your gem's dependencies in prosereflect.gemspec
 gemspec
 
-gem "lutaml-model", "~> 0.8.164"
+gem "lutaml", "~> 0.12.0"
 gem "rake"
 gem "rspec"
 gem "rubocop"
