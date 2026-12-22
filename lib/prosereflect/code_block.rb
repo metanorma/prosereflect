@@ -81,6 +81,8 @@ module Prosereflect
     end
 
     def text_content
+      return content.map(&:text_content).join if content.is_a?(Array)
+
       content.to_s
     end
 
